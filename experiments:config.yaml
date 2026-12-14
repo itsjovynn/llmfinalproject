@@ -1,0 +1,8 @@
+modes:
+  - no_rag
+  - dense_rag
+  - hybrid_rerank
+pdf_folder: data
+sleep_seconds: 4
+output_csv: results/eval_results.csv
+output_chart: results/evaluation_chart.png
