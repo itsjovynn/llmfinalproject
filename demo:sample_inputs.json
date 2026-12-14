@@ -1,0 +1,18 @@
+[
+  {
+    "query": "What happens if our final project is unrelated to the October 26 final proposal?",
+    "category": "in_scope_policy"
+  },
+  {
+    "query": "How many late days are allowed for homework and do they apply to the final project?",
+    "category": "in_scope_policy"
+  },
+  {
+    "query": "Which class covers vLLM, SGLang, and Paged attention?",
+    "category": "in_scope_syllabus"
+  },
+  {
+    "query": "What is the exact room number and date for the in-person Final Exam?",
+    "category": "out_of_scope_abstention"
+  }
+]
